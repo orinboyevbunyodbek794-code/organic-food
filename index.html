@@ -6,13 +6,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="./css/style.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   </head>
   <body>
     <div class="kontainer">
@@ -59,7 +53,12 @@
               industry. Lorem Ipsum has been the industry's standard dummy text
               ever since the 1500s, when an unknown printer took a galley...
             </p>
-            <img class="block mx-auto" src="./images/Group 5290.png" alt="" />
+            <div class="flex justify-center  gap-2">
+              <p class="text-xl mt-[16px]">Order Now</p>
+              <div class="w-[56px] h-[56px] bg-green-500 rounded-full pt-[17px] text-white">
+                <i class=" fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
           </div>
           <img class="absolute top-[-40px]" src="./images/barg.png" alt="" />
           <img
@@ -168,21 +167,26 @@
           </div>
         </div>
         <div
-          class="main-two w-full h-[850px] bg-[rgba(9,166,109,0.05)] flex justify-around items-center"
+          class="main-two w-full h-[850px] bg-[rgba(9,166,109,0.05)] flex justify-evenly items-center"
         >
           <div class="imgs">
             <img src="./images/main-two-img.png" alt="" />
           </div>
-          <div class="text w-[600px]">
+          <div class="text w-[650px]">
             <h1 class="text-6xl font-bold mb-[30px]">Explor Our Special Items</h1>
             <p class="text-[rgba(85,85,85,1)] mt-[20px] text-xl">
               Lorem Ipsum is simply dummy text of the printing and typesetting
               industry. Lorem Ipsum has been the industry's standard dummy text
               ever since the 1500s, when an unknown printer...
             </p>
-            <div class="imgs flex items-center">
-              <img class="inline-block mt-[-260px]" src="./images/Group 5290.png" alt="" />
-              <img class="inline-block ms-[-30px]" src="./images/barg.png" alt="" />
+            <div class="imgs flex gap-10 items-center">
+              <div class="flex mt-[-250px] gap-2 ">
+                <p class="">Explor Now</p>
+                <div class="w-[66px] h-[50px] bg-green-500 rounded-full pt-[15px] text-white">
+                  <i class="ms-4 fa-solid fa-arrow-right"></i>
+                </div>
+              </div>
+              <img class="inline-block ms-[50px] " src="./images/barg.png" alt="" />
             </div>
           </div>
         </div>
@@ -242,4 +246,4 @@
     </div>
     <script src="./app.js"></script>
   </body>
-</html>
+</html> 
